@@ -1,0 +1,27 @@
+:root{
+    --white: #ffffff;
+    --black: #252525;
+    --red: #e00837;
+    --blue: #040d57;
+
+    /*LIGHT MODE*/
+    --bg: var(--white);
+    --bg-container: var(--red);
+}
+
+body.dark-mode{
+    --bg: var(--black);
+    --bg-container: var(--blue);
+}
+
+body{
+    height: 100vh;
+    background-color: var(--bg);
+}
+
+.container{
+    width: 300px;
+    height: 300px;
+    border: 1px solid black;
+    background-color: var(--bg-container);
+}
